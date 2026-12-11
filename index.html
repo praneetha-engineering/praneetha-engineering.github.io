@@ -55,6 +55,7 @@ dl{margin:0}dt{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;co
 form{display:grid;gap:14px}label{font-size:.85rem;color:var(--muted);font-weight:500}
 input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;margin-top:4px}
 input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.ok{display:none;background:#e6f4ea;color:#14532d;border:1px solid #9fd3ae;border-radius:12px;padding:14px 16px;margin-bottom:16px;font-weight:500}
 footer{background:var(--primary);color:var(--on-primary);text-align:center;padding:30px 20px calc(30px + env(safe-area-inset-bottom,0px));font-size:.88rem}
 footer b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:4px}
 @media (max-width:640px){.hero{padding:44px 22px}.logo small{display:none}.stat{border-right:0;border-bottom:1px solid var(--border)}}
@@ -112,12 +113,17 @@ footer b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:4
 <dt>GST number</dt><dd data-i="gst"></dd>
 </dl><a class="btn solid" style="text-decoration:none;margin:22px 0 0" href="https://wa.me/919590544402?text=Hello%20Praneetha%20Engineerings%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
 <div class="card"><h3 style="margin-bottom:14px">Send an enquiry</h3>
-<form id="f">
-<div><label for="n">Your name</label><input id="n" required></div>
-<div><label for="c">Company</label><input id="c"></div>
-<div><label for="m">Requirement details</label><textarea id="m" rows="4"></textarea></div>
+<div class="ok" id="sent">✓ Thank you. Your enquiry has been sent. We will contact you shortly.</div>
+<form id="f" action="https://formsubmit.co/praneetha.engineering.nlg@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New website enquiry – Praneetha Engineerings">
+<input type="hidden" name="_next" value="https://praneetha-engineering.github.io/?sent=1#contact">
+<input type="hidden" name="_captcha" value="false">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<div><label for="n">Your name</label><input id="n" name="Name" required></div>
+<div><label for="c">Company</label><input id="c" name="Company"></div>
+<div><label for="t">Gear type</label><select id="t" name="Gear type"><option>Spur</option><option>Helical</option><option>Bevel</option><option>Worm</option><option>Other</option></select></div>
+<div><label for="m">Requirement details</label><textarea id="m" name="Requirement" rows="4"></textarea></div>
 <button class="btn solid" type="submit" style="margin:0">Send enquiry</button>
-<p id="msg" style="margin:0;color:var(--primary);font-weight:500"></p>
 </form></div>
 </div>
 </section>
@@ -147,14 +153,10 @@ function go(p){location.hash=p;show(p)}
 document.addEventListener("click",function(e){
  var g=e.target.closest("[data-go]");if(g){go(g.dataset.go)}});
 window.addEventListener("hashchange",function(){show(location.hash.slice(1))});
-document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
- var btn=e.target.querySelector("button"),msg=document.getElementById("msg");
- btn.disabled=true;btn.textContent="Sending...";
- fetch("https://formsubmit.co/ajax/"+INFO.email,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name:n.value,company:c.value,gear_type:t.value,message:m.value,_subject:"Website enquiry from "+n.value})})
- .then(function(r){return r.json()})
- .then(function(){msg.textContent="Thank you. Your enquiry has been sent. We will contact you shortly.";e.target.reset()})
- .catch(function(){msg.textContent="Sorry, something went wrong. Please call or email us directly."})
- .finally(function(){btn.disabled=false;btn.textContent="Send enquiry"})});
+if(location.search.indexOf("sent=1")>-1){
+ document.getElementById("sent").style.display="block";
+ history.replaceState(null,"",location.pathname+"#contact");
+}
 show(location.hash.slice(1)||"home");
 </script>
 </body>
