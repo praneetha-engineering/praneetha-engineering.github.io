@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Praneetha Engineerings – Precision Gear Manufacturers</title>
+<meta name="claude:search" content="Company website for Praneetha Engineerings, a precision gear manufacturer led by N Lingaraje Gowda with experience since the late 1990s. Visitors browse Home, About, Products, Infrastructure and Contact pages and send an enquiry by email. Elegant ivory, deep green and brass design with serif headings.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#faf7f2;--surface:#fff;--text:#1c2321;--muted:#5f6b67;--primary:#0f3d3e;--on-primary:#faf7f2;--accent:#b8893b;--accent-soft:#f3ead8;--border:#e6dfd2;--shadow:0 6px 24px rgba(15,61,62,.08);
+--serif:"Playfair Display",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1413;--surface:#142120;--text:#ece8df;--muted:#9fb0aa;--primary:#6fb5ac;--on-primary:#0c1413;--accent:#d4a85a;--accent-soft:#222a22;--border:#243431;--shadow:none;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1413;--surface:#142120;--text:#ece8df;--muted:#9fb0aa;--primary:#6fb5ac;--on-primary:#0c1413;--accent:#d4a85a;--accent-soft:#222a22;--border:#243431;--shadow:none;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.7 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.2;margin:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10}
+.bar{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.logo{display:flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;color:var(--text);padding:0;text-align:left}
+.mark{width:38px;height:38px;border-radius:50%;background:var(--primary);color:var(--on-primary);display:grid;place-items:center;font:700 1.15rem var(--serif);box-shadow:0 0 0 3px var(--accent-soft),0 0 0 4px var(--accent)}
+.logo b{font:700 1.1rem var(--serif);display:block;line-height:1.1}.logo small{color:var(--muted);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav button{background:none;border:0;color:var(--muted);padding:8px 13px;font:500 .92rem var(--sans);cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent}
+nav button:hover{color:var(--text)}nav button.on{color:var(--primary);border-color:var(--accent)}
+main{max-width:1080px;margin:auto;padding:28px 20px 56px}
+.page{display:none}.page.show{display:block;animation:f .45s ease}
+@keyframes f{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:64px 36px;background:linear-gradient(135deg,#0f3d3e,#0a2627);color:#faf7f2;box-shadow:var(--shadow)}
+.hero svg{position:absolute;right:-70px;top:50%;width:380px;height:380px;margin-top:-190px;opacity:.14;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.eyebrow{color:#d9b46a;letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;font-weight:600;margin-bottom:14px}
+.hero h1{font-size:clamp(2rem,5.5vw,3.2rem);max-width:640px;position:relative}
+.hero p{max-width:520px;color:#d7e0dc;margin:16px 0 8px;position:relative}
+.btn{display:inline-block;border-radius:999px;padding:12px 26px;font:600 .95rem var(--sans);cursor:pointer;margin:12px 10px 0 0;border:1.5px solid transparent;position:relative;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:#d9b46a;color:#1c1608}.btn.line{background:transparent;color:#faf7f2;border-color:#faf7f2aa}
+.btn.solid{background:var(--primary);color:var(--on-primary)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:28px 0;background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow)}
+.stat{padding:22px;text-align:center;border-right:1px solid var(--border)}.stat:last-child{border:0}
+.stat b{display:block;font:700 1.4rem var(--serif);color:var(--primary)}.stat span{color:var(--muted);font-size:.88rem}
+.sec{margin:44px 0 18px}.sec h2{font-size:clamp(1.5rem,3.5vw,2rem)}
+.sec h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent);margin-top:10px;border-radius:2px}
+.sec p{color:var(--muted);margin:10px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px;box-shadow:var(--shadow);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card h3{font-size:1.15rem;margin-bottom:8px}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px}
+.card.hide{display:none}
+.band{margin-top:44px;border-radius:20px;padding:36px;background:var(--accent-soft);border:1px solid var(--border);text-align:center}
+.band h2{font-size:1.6rem}.band p{color:var(--muted);margin:8px 0 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 22px}
+.chip{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 18px;cursor:pointer;font:500 .9rem var(--sans)}
+.chip.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.acc{background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.acc button{width:100%;text-align:left;background:none;border:0;color:var(--text);padding:18px 22px;font:600 1.02rem var(--sans);cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.acc button i{font-style:normal;color:var(--accent);font-size:1.4rem;transition:transform .25s}
+.acc .b{display:none;padding:0 22px 20px;color:var(--muted)}.acc.open .b{display:block}.acc.open i{transform:rotate(45deg)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start}
+dl{margin:0}dt{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-top:14px}dd{margin:2px 0 0}
+form{display:grid;gap:14px}label{font-size:.85rem;color:var(--muted);font-weight:500}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;margin-top:4px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.note{font-size:.82rem;color:var(--muted);margin:0}
+footer{background:var(--primary);color:var(--on-primary);text-align:center;padding:30px 20px calc(30px + env(safe-area-inset-bottom,0px));font-size:.88rem}
+footer b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:4px}
+@media (max-width:640px){.hero{padding:44px 22px}.logo small{display:none}.stat{border-right:0;border-bottom:1px solid var(--border)}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<button class="logo" data-go="home"><span class="mark">P</span><span><b data-i="company"></b><small>Gear Manufacturers</small></span></button>
+<nav id="nav"><button data-go="home">Home</button><button data-go="about">About</button><button data-go="products">Products</button><button data-go="infrastructure">Infrastructure</button><button data-go="contact">Contact</button></nav>
+</div></header>
+
+<main>
+<section class="page" id="home">
+<div class="hero">
+<svg id="gear" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+<div class="eyebrow">Precision · Reliability · Trust</div>
+<h1>Gears engineered with care, delivered with commitment</h1>
+<p>Led by <span data-i="owner"></span>, <span data-i="company"></span> brings decades of gear manufacturing experience to industrial and heavy engineering customers.</p>
+<button class="btn gold" data-go="products">Explore Products</button><button class="btn line" data-go="contact">Request a Quote</button>
+</div>
+<div class="stats">
+<div class="stat"><b>Since the late 1990s</b><span>In gear manufacturing</span></div>
+<div class="stat"><b>Made to drawing</b><span>Custom gears to your specification</span></div>
+<div class="stat"><b>Quality checked</b><span>Inspection before every dispatch</span></div>
+</div>
+<div class="sec"><h2>Why customers choose us</h2></div>
+<div class="grid">
+<div class="card"><div class="ico">⚙</div><h3>Deep experience</h3><p>Hands-on expertise built over more than two decades in gear manufacturing.</p></div>
+<div class="card"><div class="ico">✓</div><h3>Uncompromising quality</h3><p>Dimensions and finish verified against your drawings and standards.</p></div>
+<div class="card"><div class="ico">⏱</div><h3>Dependable delivery</h3><p>Realistic schedules, kept. Your production line stays moving.</p></div>
+</div>
+<div class="band"><h2>Need gears for your next project?</h2><p>Share your drawing or requirement and we will respond promptly.</p><button class="btn solid" data-go="contact">Get in touch</button></div>
+</section>
+
+<section class="page" id="about">
+<div class="sec" style="margin-top:0"><h2>About us</h2></div>
+<div class="split">
+<div class="card"><p style="font-size:1.02rem">Our founder, <b data-i="owner"></b>, has worked in gear manufacturing since the late 1990s. After many years in a partnership firm, and following an amicable separation, he established <span data-i="company"></span> to carry forward his expertise as an independent enterprise.</p><p style="margin-top:14px">Our approach is simple: understand the requirement, manufacture with precision, inspect thoroughly, and deliver on time.</p></div>
+<div class="grid" style="grid-template-columns:1fr">
+<div class="card"><h3>Our mission</h3><p>To supply dependable, precisely made gears that keep our customers’ machines running.</p></div>
+<div class="card"><h3>Our values</h3><p>Quality, honesty and timely delivery in every order.</p></div>
+</div></div>
+<button class="btn solid" data-go="infrastructure">See our facility</button>
+</section>
+
+<section class="page" id="products">
+<div class="sec" style="margin-top:0"><h2>Our products</h2><p>Filter by gear type. Edit this list to match your range.</p></div>
+<div class="chips" id="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="spur">Spur</button><button class="chip" data-f="helical">Helical</button><button class="chip" data-f="bevel">Bevel</button><button class="chip" data-f="worm">Worm</button></div>
+<div class="grid" id="plist">
+<div class="card" data-t="spur"><div class="ico">⚙</div><h3>Spur gears</h3><p>Straight-tooth gears for dependable general power transmission.</p></div>
+<div class="card" data-t="helical"><div class="ico">⚙</div><h3>Helical gears</h3><p>Smooth, quiet running gears suited to higher loads and speeds.</p></div>
+<div class="card" data-t="bevel"><div class="ico">⚙</div><h3>Bevel gears</h3><p>Transmit power between shafts that meet at an angle.</p></div>
+<div class="card" data-t="worm"><div class="ico">⚙</div><h3>Worm gears and wheels</h3><p>High-reduction drives for compact assemblies.</p></div>
+</div>
+<div class="band"><h2>Don’t see your gear?</h2><p>We manufacture to your drawing or sample. Tell us what you need.</p><button class="btn solid" data-go="contact">Send an enquiry</button></div>
+</section>
+
+<section class="page" id="infrastructure">
+<div class="sec" style="margin-top:0"><h2>Infrastructure and quality</h2><p>Tap a section to open. Replace the details with your actual equipment.</p></div>
+<div class="acc"><button>Machinery <i>+</i></button><div class="b">Gear hobbing, gear shaping, lathes, milling and grinding. [List your machines here]</div></div>
+<div class="acc"><button>Quality control <i>+</i></button><div class="b">Dimensional inspection, hardness testing and final checks before dispatch. [List your instruments here]</div></div>
+<div class="acc"><button>Materials <i>+</i></button><div class="b">Alloy steels, carbon steels and other materials as specified in the drawing. [Add materials]</div></div>
+<div class="acc"><button>Registrations <i>+</i></button><div class="b">GST: <span data-i="gst"></span><br>Udyam: <span data-i="udyam"></span><br>Certifications: [Add ISO or others, if any]</div></div>
+</section>
+
+<section class="page" id="contact">
+<div class="sec" style="margin-top:0"><h2>Contact us</h2><p>We would be glad to hear from you.</p></div>
+<div class="split">
+<div class="card"><dl>
+<dt>Proprietor</dt><dd data-i="owner"></dd>
+<dt>Company</dt><dd data-i="company"></dd>
+<dt>Address</dt><dd data-i="address"></dd>
+<dt>Phone</dt><dd data-i="phone"></dd>
+<dt>Email</dt><dd data-i="email"></dd>
+<dt>GST number</dt><dd data-i="gst"></dd>
+<dt>Udyam registration</dt><dd data-i="udyam"></dd>
+</dl></div>
+<div class="card"><h3 style="margin-bottom:14px">Send an enquiry</h3>
+<form id="f">
+<div><label for="n">Your name</label><input id="n" required></div>
+<div><label for="c">Company</label><input id="c"></div>
+<div><label for="t">Gear type</label><select id="t"><option>Spur</option><option>Helical</option><option>Bevel</option><option>Worm</option><option>Other</option></select></div>
+<div><label for="m">Requirement details</label><textarea id="m" rows="4"></textarea></div>
+<button class="btn solid" type="submit" style="margin:0">Send enquiry</button>
+<p class="note">This opens your email app with the message ready to send.</p>
+</form></div>
+</div>
+</section>
+</main>
+
+<footer><b data-i="company"></b>Precision gear manufacturers · © 2026 All rights reserved</footer>
+
+<script>
+/* ====== EDIT YOUR DETAILS HERE (only change the text between the quotes) ====== */
+var INFO={
+ owner:"N Lingaraje Gowda",
+ company:"Praneetha Engineerings",
+ address:"[Your address, city, PIN code]",
+ phone:"[Phone number]",
+ email:"[Email address]",
+ gst:"[GST number]",
+ udyam:"[Udyam registration number]"
+};
+/* ====== END OF DETAILS ====== */
+document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=INFO[e.dataset.i]});
+(function(){var p=[],n=12,ro=90,ri=72;for(var i=0;i<n*4;i++){var a=i/(n*4)*6.2832,r=(i%4<2)?ro:ri;p.push((Math.cos(a)*r).toFixed(1)+","+(Math.sin(a)*r).toFixed(1))}
+document.getElementById("gear").innerHTML='<polygon points="'+p.join(" ")+'" fill="#d9b46a"/><circle r="38" fill="#0a2627"/>'})();
+var pages=["home","about","products","infrastructure","contact"];
+function show(p){if(pages.indexOf(p)<0)p="home";
+ pages.forEach(function(id){document.getElementById(id).classList.toggle("show",id===p)});
+ document.querySelectorAll("#nav button").forEach(function(b){b.classList.toggle("on",b.dataset.go===p)});window.scrollTo(0,0)}
+function go(p){location.hash=p;show(p)}
+document.addEventListener("click",function(e){
+ var g=e.target.closest("[data-go]");if(g){go(g.dataset.go);return}
+ var c=e.target.closest(".chip");
+ if(c){document.querySelectorAll(".chip").forEach(function(x){x.classList.toggle("on",x===c)});
+  document.querySelectorAll("#plist .card").forEach(function(k){k.classList.toggle("hide",c.dataset.f!=="all"&&k.dataset.t!==c.dataset.f)});return}
+ var a=e.target.closest(".acc button");if(a)a.parentNode.classList.toggle("open")});
+window.addEventListener("hashchange",function(){show(location.hash.slice(1))});
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
+ var to=(INFO.email.indexOf("@")>0&&INFO.email.indexOf("[")<0)?INFO.email:"";
+ var body="Name: "+n.value+"\nCompany: "+c.value+"\nGear type: "+t.value+"\n\n"+m.value;
+ window.open("mailto:"+to+"?subject="+encodeURIComponent("Enquiry from "+n.value)+"&body="+encodeURIComponent(body))});
+show(location.hash.slice(1)||"home");
+</script>
+</body>
+</html>
