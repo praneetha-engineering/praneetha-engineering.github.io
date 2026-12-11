@@ -67,6 +67,7 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-
 footer{background:var(--primary);color:var(--on-primary);text-align:center;padding:30px 20px calc(30px + env(safe-area-inset-bottom,0px));font-size:.88rem}
 footer b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:4px}
 @media (max-width:640px){.hero{padding:44px 22px}.logo small{display:none}.stat{border-right:0;border-bottom:1px solid var(--border)}}
+.portrait{width:100%;max-height:380px;object-fit:cover;object-position:top;border-radius:12px;margin-bottom:18px;display:block}
 </style>
 </head>
 <body>
@@ -101,7 +102,7 @@ footer b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:4
 <section class="page" id="about">
 <div class="sec" style="margin-top:0"><h2>About us</h2></div>
 <div class="split">
-<div class="card"><p style="font-size:1.02rem">Our founder, <b data-i="owner"></b>, has worked in gear manufacturing since the late 1990s. After many years in a partnership firm, and following an amicable separation, he established <span data-i="company"></span> to carry forward his expertise as an independent enterprise.</p><p style="margin-top:14px">Our approach is simple: understand the requirement, manufacture with precision, inspect thoroughly, and deliver on time.</p></div>
+<div class="card"><img class="portrait" src="lingaraje.jpg" alt="N Lingaraje Gowda, founder of Praneetha Engineerings"><p style="font-size:1.02rem">Our founder,, <b data-i="owner"></b>, has worked in gear manufacturing since the late 1990s. After many years in a partnership firm, and following an amicable separation, he established <span data-i="company"></span> to carry forward his expertise as an independent enterprise.</p><p style="margin-top:14px">Our approach is simple: understand the requirement, manufacture with precision, inspect thoroughly, and deliver on time.</p></div>
 <div class="grid" style="grid-template-columns:1fr">
 <div class="card"><h3>Our mission</h3><p>To supply dependable, precisely made gears that keep our customers’ machines running.</p></div>
 <div class="card"><h3>Our values</h3><p>Quality, honesty and timely delivery in every order.</p></div>
@@ -148,7 +149,6 @@ footer b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:4
 <div><label for="t">Gear type</label><select id="t"><option>Spur</option><option>Helical</option><option>Bevel</option><option>Worm</option><option>Other</option></select></div>
 <div><label for="m">Requirement details</label><textarea id="m" rows="4"></textarea></div>
 <button class="btn solid" type="submit" style="margin:0">Send enquiry</button>
-<p class="note">This opens your email app with the message ready to send.</p>
 </form></div>
 </div>
 </section>
@@ -161,11 +161,10 @@ footer b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:4
 var INFO={
  owner:"N Lingaraje Gowda",
  company:"Praneetha Engineerings",
- address:"[Your address, city, PIN code]",
- phone:"[Phone number]",
- email:"[Email address]",
- gst:"[GST number]",
- udyam:"[Udyam registration number]"
+ address:"Plot No. 410-413/40. Weavers Colony, Hebbal Industrial Area, Mysuru-570016",
+ phone:"+91 9590544402",
+ email:"praneetha.engineering.nlg@gmail.com",
+ gst:"29AGGPG0010N1ZM",
 };
 /* ====== END OF DETAILS ====== */
 document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=INFO[e.dataset.i]});
